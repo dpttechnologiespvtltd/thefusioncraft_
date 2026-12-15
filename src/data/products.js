@@ -2069,8 +2069,8 @@ export const FUSION_CRAFT_CONFIG = {
   address: "4/41, Ground Floor, Sarvaria Market, Bazar Gali, Vishwas Nagar, Shahdara, Delhi-110032",
   hours: "Monday - Sunday: 10:00 AM - 8:30 PM",
   email: "thefusioncraft.delhi@gmail.com",
-  instagramUrl: "https://www.instagram.com/the.fusioncraft/",
-  instagramHandle: "@the.fusioncraft",
+instagramUrl: "https://www.instagram.com/thefusioncraft7/",
+instagramHandle: "@thefusioncraft7",
   facebookUrl: "https://www.facebook.com/share/1KZPzJqvwQ/"
 };
 
